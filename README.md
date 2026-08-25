@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Manjunatha K 👋
 
-<!--
-**manjunathak0708/manjunathak0708** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Artificial Intelligence & Machine Learning Student at REVA University
 
-Here are some ideas to get you started:
+💻 Currently focused on C++ and Data Structures & Algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Learning Web Development and MERN Stack
+
+🏆 2nd Place — GeeksforGeeks Coding Contest
+
+🎯 Aspiring Software Engineer | Exploring AI/ML
+
+## Currently Learning
+
+- C++
+- Data Structures & Algorithms
+- JavaScript
+- React
+- Node.js
+- MongoDB
+
+## Coding Profiles
+
+- [LeetCode](https://leetcode.com/u/manjunathak007008/)
+- [LinkedIn](https://linkedin.com/in/manjunatha-k-a069953b9/)
+
+## Projects
+
+- 2D Graphic Editor
+- More projects coming soon
